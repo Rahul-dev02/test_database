@@ -56,21 +56,25 @@ const Edit = ({ params }: { params: Promise<{ sno: string }> }) => {
           <div className="m-4 p-4 border w-max rounded bg-gray-100 relative pb-11">
             <label>
               Name:
-              <input type="text" name="name" value={data.name} onChange={handleChange} className="border p-1 w-full" />
+              <input type="text" name="name" value={data.name} onChange={handleChange}
+               className="border p-1 w-full" />
             </label>
             <br />
             <label>
               Age:
-              <input type="number" name="age" value={data.age} onChange={handleChange} className="border p-1 w-full" />
+              <input type="number" name="age" value={data.age} onChange={handleChange} 
+              className="border p-1 w-full" />
             </label>
             <br />
             <label>
               Email:
-              <input type="email" name="email" value={data.email} onChange={handleChange} className="border p-1 w-full" />
+              <input type="email" name="email" value={data.email} 
+              onChange={handleChange} className="border p-1 w-full" />
             </label>
             <br />
             <button
-              className="mt-4 bg-blue-500 text-white px-3 py-1 cursor-pointer rounded-b-md absolute left-4 bottom-1"
+              className="mt-4 bg-blue-500 text-white px-3 py-1 
+              cursor-pointer rounded-b-md absolute left-4 bottom-1"
               onClick={() => router.push('/')}
             >
               Cancel
@@ -79,7 +83,8 @@ const Edit = ({ params }: { params: Promise<{ sno: string }> }) => {
               type="button"
               value="Update data"
               onClick={handleUpdate}
-              className="mt-4 bg-blue-500 text-white px-3 py-1 cursor-pointer rounded-b-md absolute right-4 bottom-1"
+              className="mt-4 bg-blue-500 text-white px-3 py-1 
+              cursor-pointer rounded-b-md absolute right-4 bottom-1"
             />
           </div>
         ) : (
